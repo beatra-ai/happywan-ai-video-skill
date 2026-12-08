@@ -1,0 +1,20 @@
+{
+  "name": "happywan-ai-video-skill",
+  "interface": {
+    "displayName": "HappyWan AI Video"
+  },
+  "plugins": [
+    {
+      "name": "happywan-ai-video",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

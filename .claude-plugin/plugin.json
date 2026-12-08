@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "happywan-ai-video",
+  "displayName": "HappyWan AI Video",
+  "version": "0.1.1",
+  "description": "Make HappyWan AI videos from text, a photo, first and last frames, or references: 2 to 45 seconds with sound, up to 1080p, for stories, ads, and social posts.",
+  "author": {
+    "name": "Beatra AI",
+    "url": "https://github.com/beatra-ai"
+  },
+  "homepage": "https://beatra.ai/skills/happywan-ai-video",
+  "repository": "https://github.com/beatra-ai/happywan-ai-video-skill",
+  "license": "MIT-0",
+  "keywords": [
+    "HappyWan AI video generator",
+    "HappyWan",
+    "Happy Wan",
+    "HappyWan video",
+    "Alibaba HappyWan",
+    "text to video AI",
+    "image to video AI",
+    "AI video with sound",
+    "long AI video generator",
+    "first and last frame video",
+    "reference to video",
+    "extend video AI"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.beatra.ai",
+  "supportUrl": "https://github.com/beatra-ai/.github/blob/main/SUPPORT.md",
+  "privacyPolicyUrl": "https://beatra.ai/privacy",
+  "termsOfServiceUrl": "https://beatra.ai/terms"
+}
