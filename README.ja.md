@@ -23,7 +23,7 @@
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.1 |
+| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.2 |
 
 このリポジトリは [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/happywan-ai-video) から自動的に公開されています。問題の報告はそちらへお願いします。
 
@@ -131,7 +131,7 @@ https://github.com/beatra-ai/happywan-ai-video-skill から happywan-ai-video �
 
 ## 技術仕様と出力上限
 
-2026-12-08 時点。最新の一覧：https://docs.beatra.ai/ja/docs/models
+2026-12-09 時点。最新の一覧：https://docs.beatra.ai/ja/docs/models
 
 - **アップロード** — 1 ファイルあたり最大 100 MB。下記の各モデルの入力制限も適用されます
 - **テキストから動画** — 2 モデル（HappyWan、HappyWan Prime）／480p〜1080p／2〜45 秒／アスペクト比 16:9、1:1、21:9、3:4、4:3、9:16／MOV、MP4

@@ -23,7 +23,7 @@ Make videos with HappyWan, Alibaba's AI video model: start from text, a photo, f
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.1 |
+| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.2 |
 
 This repository is published automatically from [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/happywan-ai-video). Report issues there.
 
@@ -133,7 +133,7 @@ Prompt:
 
 ## Technical Specifications & Output Limits
 
-As of 2026-12-08. Live list: https://docs.beatra.ai/en/docs/models
+As of 2026-12-09. Live list: https://docs.beatra.ai/en/docs/models
 
 - **Uploads** — up to 100 MB per file; the per-model input limits below also apply
 - **Text to video** — 2 models (HappyWan, HappyWan Prime); 480p to 1080p; 2–45 s; aspect ratios 16:9, 1:1, 21:9, 3:4, 4:3, 9:16; MOV, MP4
@@ -145,7 +145,7 @@ As of 2026-12-08. Live list: https://docs.beatra.ai/en/docs/models
 
 ## Why use Beatra instead of calling model APIs directly
 
-- **One account for every model this skill uses** — Text to video 2; Image to video 2; First and last frames to video 2; Reference to video 2; Video editing 2; Video extension 2 (HappyWan, HappyWan Prime) (as of 2026-12-08), behind one Beatra sign-in; no keys from individual model providers to manage.
+- **One account for every model this skill uses** — Text to video 2; Image to video 2; First and last frames to video 2; Reference to video 2; Video editing 2; Video extension 2 (HappyWan, HappyWan Prime) (as of 2026-12-09), behind one Beatra sign-in; no keys from individual model providers to manage.
 - **You decide what gets paid for** — Paid renders run only when you ask for that exact render or approve its card, which shows the live credit estimate.
 - **Direction before rendering** — the skill plans, directs, and reviews the work, then renders it on Beatra.
 - **Files you can verify** — every file under `skills/` matches the release archive on cdn.beatra.ai byte for byte, checked by SHA-256 before each push; the only addition is `install-source.json`, which says the copy came from GitHub.

@@ -23,7 +23,7 @@
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.1 |
+| [`happywan-ai-video`](skills/happywan-ai-video) | [SKILL.md](skills/happywan-ai-video/SKILL.md) | 0.1.2 |
 
 本仓库由 [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/happywan-ai-video) 自动发布，问题请到那里反馈。
 
@@ -131,7 +131,7 @@ gh skill install beatra-ai/happywan-ai-video-skill happywan-ai-video
 
 ## 技术规格与输出限制
 
-截至 2026-12-08。实时列表：https://docs.beatra.ai/zh/docs/models
+截至 2026-12-09。实时列表：https://docs.beatra.ai/zh/docs/models
 
 - **上传** — 单个文件最大 100 MB；同时适用下方各模型的输入限制
 - **文生视频** — 2 个模型（HappyWan、HappyWan Prime）；480p 至 1080p；2–45 秒；画幅 16:9、1:1、21:9、3:4、4:3、9:16；MOV、MP4
@@ -143,7 +143,7 @@ gh skill install beatra-ai/happywan-ai-video-skill happywan-ai-video
 
 ## 为什么用 Beatra，而不是直接调用模型 API
 
-- **一个账号用到本 skill 的全部模型** — 文生视频 2；图生视频 2；首尾帧生视频 2；参考生视频 2；视频编辑 2；视频延长 2（HappyWan、HappyWan Prime）（截至 2026-12-08），一次 Beatra 登录即可使用，不必分别管理各家模型的 key。
+- **一个账号用到本 skill 的全部模型** — 文生视频 2；图生视频 2；首尾帧生视频 2；参考生视频 2；视频编辑 2；视频延长 2（HappyWan、HappyWan Prime）（截至 2026-12-09），一次 Beatra 登录即可使用，不必分别管理各家模型的 key。
 - **花不花钱由你决定** — 只有你明确要求这次生成，或批准显示实时积分估算的确认卡后才会付费。
 - **先策划，再生成** — skill 先帮你规划、指导和检查，再在 Beatra 上生成。
 - **文件可以核验** — `skills/` 下的每个文件都与 cdn.beatra.ai 上的发布归档逐字节一致，每次推送前用 SHA-256 校验；另外只多一个 `install-source.json`，标明这份来自 GitHub。
