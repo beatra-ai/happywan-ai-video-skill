@@ -14,7 +14,7 @@
 | **できること** | HappyWanで、文章や写真、最初と最後のフレーム、参照素材から2〜45秒の音声付き動画を作れます。最大1080pで、ドラマや広告、SNS投稿に。 |
 | **モデル** | HappyWan、HappyWan Prime |
 | **動作要件** | Python 3.10 以上と、`SKILL.md` を読み込めるエージェント |
-| **費用** | インストールは無料。生成のたびに Beatra アカウントのクレジットを消費しますが、課金されるのは、その生成を明示的に依頼したとき、または確認カードを承認したときだけです。 |
+| **費用** | インストールは無料。新規 Beatra アカウントには有効期限なしの初期クレジット 600 が付与されます（カード登録不要）。自動更新なしの買い切り制：Starter $9.90（17,000 クレジット・30 日間）または有効期限なしの追加パック $5（7,500 クレジット）から。課金は、その生成を明示的に依頼したとき、または価格カードを承認したときのみ実行されます。 |
 | **対応エージェント** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="45 秒の HappyWan 動画 1 本から切り出した 4 コマ。山あいの架空の麺屋で、生地をのばし、ラー油をかけ、満席の客をもてなし、夕暮れにお茶を飲む。Beatra AI で生成。"></p>
@@ -28,6 +28,12 @@
 このリポジトリは [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/happywan-ai-video) から自動的に公開されています。問題の報告はそちらへお願いします。
 
 ## インストール
+
+Beatra のリモート MCP サーバーに直接接続する場合（標準 MCP OAuth によるブラウザサインイン、または SSH／コンテナ向けの[デバイス認証](https://docs.beatra.ai/ja/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=happywan-ai-video-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 [`skills`](https://skills.sh) CLI を使う場合：
 
